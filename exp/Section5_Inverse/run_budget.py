@@ -1,4 +1,4 @@
-"""Same observations, source space, fixed rho and elapsed-time budget for two solvers.
+"""Shared fixed-budget fitting kernels imported by run_three_sources.py.
 
 Reference fields and withheld responses are read only by post-fit scoring.
 Accepted iterates are retained without selecting by their true errors.
@@ -29,45 +29,12 @@ _profile = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_profile)
 power_state = _profile.power_state
 
-LABELS = {'A': 'C', 'B': 'A'}
-REFERENCE = Path(__file__).parent/'out/reference_v1'
 
 
 def dump(path, value):
     temporary = path.with_suffix(path.suffix+'.tmp')
     temporary.write_text(json.dumps(value, indent=2, allow_nan=False)+'\n', encoding='utf-8')
     temporary.replace(path)
-
-
-def training_data(label, noise, seed):
-    clean = []
-    for ell in range(3):
-        with np.load(REFERENCE/f'{LABELS[label]}_g{ell}_n640.npz') as data:
-            clean.append(data['q'][:64])
-    clean = np.array(clean)
-    return clean+noise*np.sqrt(np.mean(clean**2, axis=1))[:, None]*np.random.default_rng(seed).standard_normal(clean.shape)
-
-
-def scorer(label):
-    # This function is called only after the fitting clock has stopped.
-    validation = []
-    for ell in range(3):
-        with np.load(REFERENCE/f'{LABELS[label]}_g{ell}_n640.npz') as data:
-            validation.append(data['q'][64:])
-    validation = np.array(validation)
-    points, weights = np.polynomial.legendre.leggauss(256)
-    truth = InverseSource(LABELS[label])((points+1)/2)
-    x = np.linspace(0, 1, 1001)
-    true_grid = InverseSource(LABELS[label])(x)
-
-    def score(eta, response):
-        estimate = cheb.chebval(points, eta)
-        recovered = cheb.chebval(2*x-1, eta)
-        q_each = np.linalg.norm(response-validation, axis=1)/np.linalg.norm(validation, axis=1)
-        return dict(source_E2=float(np.sqrt(np.sum(weights*(estimate-truth)**2)/np.sum(weights*truth**2))),
-                    source_Einf=float(np.max(abs(recovered-true_grid))/np.max(abs(true_grid))),
-                    E_q_val=float(np.sqrt(np.mean(q_each**2))))
-    return score, x, true_grid
 
 
 def run_lens(observed, budget, rho, interval, progress):
@@ -165,86 +132,3 @@ def run_fdm(observed, budget, rho, interval, n, progress):
                 snapshots=snapshots, iterations=len(result['history'])-1, eta=result['eta'],
                 source_min=float(values.min()), source_max=float(values.max()),
                 forward=result['forward'], build_seconds=problem.build_seconds)
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--out', type=Path, required=True)
-    parser.add_argument('--seconds', type=float, default=200.)
-    parser.add_argument('--n', type=int, default=160)
-    parser.add_argument('--methods', default='LENS,FDM')
-    parser.add_argument('--sources', default='A,B')
-    parser.add_argument('--noises', default='0,0.01')
-    parser.add_argument('--seeds', default='0,1,2,3,4')
-    parser.add_argument('--interval', type=float, default=5.)
-    args = parser.parse_args()
-    if args.seconds<=0 or args.interval<=0:parser.error('Positive budget and interval required')
-    out = args.out.resolve()
-    out.mkdir(parents=True, exist_ok=True)
-    files = [Path(__file__), *list((ROOT/'lens').glob('inverse_*.py')),
-             ROOT/'refs/fdm_inverse.py', ROOT/'refs/fdm.py',
-             ROOT/'lens/constrained_lm.py', ROOT/'lens/env.py', ROOT/'lens/__init__.py',
-             ROOT/'exp/Section4.4_Transport/work_profile.py']
-    hashes = {p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
-    references = {p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in REFERENCE.glob('*_n640.npz')}
-    protocol = dict(version=1, seconds=args.seconds, interval=args.interval, FDM_n=args.n,
-        source_degree=16, LENS_K=24, noise_rho={'0':0., '0.01':1e-9},
-        rho_rule='zero for noiseless, otherwise fixed 1e-9; no scan or discrepancy gate',
-        source_initial='1', source_bounds=[.1,3.],
-        normal_sensors=64, dirichlet_points=192, validation_points=257, loads=3,
-        lens_warmup_stages=[[0,4],[4,8],[8,12],[16,24]], warmup_steps=80,
-        warmup_stage_max_seconds=min(20.,args.seconds/10), temporary_field_mu=1e-8,
-        final_mu=0., final_ftol=None, final_selection='last completed feasible iterate',
-        timing='construction and fitting; exclude imports, shared reference IO and post-fit evaluation',
-        deadline='keep last completed accepted iterate at or before budget; current atomic operation may finish later',
-        early_stop='retain numerically stationary/stalled final state for remaining budget',
-        curve='accepted states at >=5s intervals plus stage/final states; true errors evaluated afterward',
-        environment=env.env_info(lens.THREADS), hashes=hashes, references=references)
-    meta = out/'protocol.json'
-    if meta.exists() and json.loads(meta.read_text())!=protocol:
-        raise RuntimeError('Use a fresh directory for another protocol or code version')
-    dump(meta, protocol)
-    for label in args.sources.split(','):
-        for noise in map(float,args.noises.split(',')):
-            for seed in ([0] if noise==0 else map(int,args.seeds.split(','))):
-                for method in args.methods.split(','):
-                    rid = f'{method}_{label}_e{noise:g}_s{seed}'
-                    path = out/f'{rid}.json'
-                    if path.exists():
-                        print('SKIP',rid,flush=True)
-                        continue
-                    power_before = power_state()
-                    if power_before.get('available') and power_before.get('ac_line_status')!=1:
-                        raise RuntimeError('AC power required for elapsed-time comparison; saved completed runs are resumable')
-                    observed = training_data(label,noise,seed)
-                    rho = 0. if noise==0 else 1e-9
-                    def progress(rec):
-                        dump(out/'progress.json',dict(case=rid,**rec))
-                        print('PROGRESS',rid,json.dumps(rec),flush=True)
-                    print('BEGIN',rid,flush=True)
-                    result = (run_lens(observed,args.seconds,rho,args.interval,progress) if method=='LENS'
-                              else run_fdm(observed,args.seconds,rho,args.interval,args.n,progress))
-                    score,x,truth = scorer(label)
-                    states = result.pop('snapshots')
-                    records,arrays = [], dict(observed=observed,x=x,true_source=truth)
-                    for index,state in enumerate(states):
-                        record = {k:v for k,v in state.items() if k not in ('eta','z','tau','fields','q_validation')}
-                        record.update(score(state['eta'],state['q_validation']))
-                        records.append(record)
-                        for key in ('eta','z','tau','fields','q_validation'):
-                            if key in state:arrays[f'{key}_{index:03d}'] = state[key]
-                    eta = result.pop('eta')
-                    arrays.update(eta=eta,source=cheb.chebval(2*x-1,eta))
-                    result.update(run_id=rid,source=label,legacy_source=LABELS[label],method=method,
-                        noise=noise,seed=seed,rho=rho,budget_seconds=args.seconds,
-                        FDM_n=args.n if method=='FDM' else None,eta=eta.tolist(),
-                        power_before=power_before,power_after=power_state(),curve=records,
-                        metrics={key:records[-1][key] for key in ('source_E2','source_Einf','E_q_val')})
-                    np.savez_compressed(out/f'{rid}.npz',**arrays)
-                    dump(path,result)
-                    print('RESULT',rid,json.dumps(result['metrics']),result['status'],flush=True)
-    dump(out/'progress.json',dict(status='completed'))
-    print('DONE',flush=True)
-
-
-if __name__=='__main__':main()
