@@ -1,0 +1,15 @@
+{
+  "source_C": "Fresh n640 solves for exp(x-0.5)",
+  "source_AB": "Byte-identical previous references",
+  "sha256": {
+    "A_g0_n640.npz": "94a4e6f8a538b7c8cf543f889d56a39db3db0c197cf6351f94c4a6a07d7ef958",
+    "A_g1_n640.npz": "d3a62c9e5930c30150e11c854338a7da4d19486731bcdded44572ae52a7b886c",
+    "A_g2_n640.npz": "5ef5f58df486efffe07f0113311345ff89672c62b45870041d21ff0914d02dfa",
+    "B_g0_n640.npz": "417a4774c88a88628fee383cddcb76214eabb53911c3d02684dd0a7c90de8e6f",
+    "B_g1_n640.npz": "9a9edfa22e5a83bf8991a0594ee86e39ce182bf197b34b301e1f99f7c16125fe",
+    "B_g2_n640.npz": "112ad158fc35f9b638d025b643a57fb5fde61f4ff25b5c6b010e6a82e850ffc5",
+    "C_g0_n640.npz": "6d9f3aeaaca93f5df3609d1e61ae65a4c81a86c20093d5c676af521372dba394",
+    "C_g1_n640.npz": "f346eec2422d46bf001b5f9c47f4a7412b099551fc042f36952d7fdf11893249",
+    "C_g2_n640.npz": "96c95aea74169863af4e9e99bc730c818494f38a423a72238e10ee21f2726b1b"
+  }
+}

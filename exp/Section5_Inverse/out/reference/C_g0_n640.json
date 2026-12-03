@@ -1,0 +1,15 @@
+{
+  "source": "C",
+  "control": 0,
+  "n": 640,
+  "status": "converged",
+  "residual": 3.0268476614025985e-10,
+  "minimum_discrete_eigenvalue": 0.6812805223335548,
+  "iterations": 2,
+  "build_seconds": 5.400900499999807,
+  "fit_seconds": 38.036488600000666,
+  "flux_degree": 3,
+  "flux_radius_h": 6.0,
+  "flux_max_condition": 1186.2695063253504,
+  "formula": "exp(x-0.5)"
+}
