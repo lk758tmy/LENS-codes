@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "date": "2026-12-03",
+  "seconds": 100.0,
+  "interval": 5.0,
+  "FDM_n": 160,
+  "sources": [
+    "A",
+    "B",
+    "C"
+  ],
+  "source_formulas": {
+    "A": "1+0.3*sin(2*pi*x)+0.15*cos(6*pi*x)",
+    "B": "0.7+0.6*exp(-0.5*((x-0.5)/0.12)^2)",
+    "C": "exp(x-0.5)"
+  },
+  "source_degree": 16,
+  "LENS_K": 24,
+  "noise_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "noise_rho": {
+    "0": 0.0,
+    "0.01": 1e-09
+  },
+  "rho_rule": "zero without noise, fixed 1e-9 at 1% noise",
+  "source_initial": "1",
+  "source_bounds": [
+    0.1,
+    3.0
+  ],
+  "normal_sensors": 64,
+  "dirichlet_points": 192,
+  "validation_points": 257,
+  "loads": 3,
+  "lens_warmup_stages": [
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      16,
+      24
+    ]
+  ],
+  "warmup_steps": 80,
+  "warmup_stage_max_seconds": 10.0,
+  "temporary_field_mu": 1e-08,
+  "final_mu": 0.0,
+  "final_ftol": null,
+  "final_selection": "last completed feasible iterate at or before budget",
+  "coefficient_error": "absolute sum_j=0^16 |eta_j - true continuous Chebyshev series coefficient_j|; full constant coefficient",
+  "timing": "construction and fitting; exclude imports, shared reference IO and post-fit evaluation",
+  "deadline": "current atomic operation may finish after budget; no iterate first completed after deadline is selected",
+  "early_stop": "retain final numerically stationary/stalled state for remaining budget",
+  "allow_battery": true,
+  "power_policy": "Explicit user authorization: battery operation in performance mode permitted for this run; record actual telemetry.",
+  "hashes": {
+    "exp/Section5_Inverse/run_three_sources.py": "a9121aaa4c95e3c82b451f4776c8ce7adcee7b5138d403d91a7636526d5b0958",
+    "exp/Section5_Inverse/source_cases.py": "b9001f7699b2f853c3369dace670de1feebb7ffaeb5066a30226e649b973753f",
+    "exp/Section5_Inverse/run_budget.py": "208e537f43a977942232fa42f9bd27ae0ac69676d04858eda1492a3a70508261",
+    "lens/inverse_basis.py": "3cff3e78ae9a1be6a205898b4f4f5a911df7571527a362d43a9591c80b9b48df",
+    "lens/inverse_data.py": "a1dbc27869bd5446b0fa976e6825740bc149f26ce20cadbd1476d746182ef574",
+    "lens/inverse_diagnostics.py": "23d12d5eaee083eaf5ee7fec5918f082c8cb57337acd28515829c041dc29b5d8",
+    "lens/inverse_fit.py": "a30472e30ef22847705cfee3a8b35cc94c385eed5e036048b98017c6136478ec",
+    "refs/fdm_inverse.py": "b7efced4b4ddf41665e451bd78332fbef612ab93c6415dea8dc0a227c45a4729",
+    "refs/fdm.py": "ec58b556b21f8ba9659511159d91f2e5676fb4dbacfcd92dc28c3809b78596e9",
+    "lens/constrained_lm.py": "949bdb26e7957e87990b11baecdeea97d4d178102582addff303635df0abca0d",
+    "lens/env.py": "3a4b04bc7bbd500e45ea3106018446c5d5bf3a83c146946041f239f3f0bd5b97",
+    "lens/__init__.py": "4e08fa3f834be122f5e2990df16bf0513bf5fd43ea177ad9109ece12b8b73982",
+    "exp/Section4.4_Transport/work_profile.py": "9651daa9752cdcd4f0194efa383d54b929b2194043126945a7d945723d29ef67"
+  },
+  "references": {
+    "A_g0_n640.npz": "94a4e6f8a538b7c8cf543f889d56a39db3db0c197cf6351f94c4a6a07d7ef958",
+    "A_g1_n640.npz": "d3a62c9e5930c30150e11c854338a7da4d19486731bcdded44572ae52a7b886c",
+    "A_g2_n640.npz": "5ef5f58df486efffe07f0113311345ff89672c62b45870041d21ff0914d02dfa",
+    "B_g0_n640.npz": "417a4774c88a88628fee383cddcb76214eabb53911c3d02684dd0a7c90de8e6f",
+    "B_g1_n640.npz": "9a9edfa22e5a83bf8991a0594ee86e39ce182bf197b34b301e1f99f7c16125fe",
+    "B_g2_n640.npz": "112ad158fc35f9b638d025b643a57fb5fde61f4ff25b5c6b010e6a82e850ffc5",
+    "C_g0_n640.npz": "6d9f3aeaaca93f5df3609d1e61ae65a4c81a86c20093d5c676af521372dba394",
+    "C_g1_n640.npz": "f346eec2422d46bf001b5f9c47f4a7412b099551fc042f36952d7fdf11893249",
+    "C_g2_n640.npz": "96c95aea74169863af4e9e99bc730c818494f38a423a72238e10ee21f2726b1b"
+  },
+  "environment": {
+    "cpu": "Intel(R) Core(TM) Ultra 5 338H",
+    "python": "3.14.6",
+    "numpy": "2.5.1",
+    "torch": "2.14.0+xpu",
+    "threads": 4
+  }
+}
