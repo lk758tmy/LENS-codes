@@ -19,7 +19,7 @@ def export(args):
     out=args.out.resolve();fig=out/'figures';fig.mkdir(parents=True,exist_ok=True)
     extra=[]
     data=ROOT/'exp/release_2026-11-05'
-    inverse=ROOT/'exp/Section5_Inverse/out/budget200_2026-11-19'
+    inverse=ROOT/'exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03'
     if args.rerun_root:
         rerun=args.rerun_root.resolve();data=rerun/'forward';inverse=rerun/'inverse'
         required=[data/'dirichlet',data/'transport_K16',data/'corners',inverse]
@@ -29,8 +29,7 @@ def export(args):
                '--ot-superellipse-root',rerun/'superellipse',
                '--ot-fdm-comparison',rerun/'ot_fdm/comparison.json']
     call('exp/export_tables.py','--out',out/'forward','--figures','--no-paper-check',*extra)
-    call('exp/Section5_Inverse/export_budget.py','--data-root',inverse,'--out',out/'inverse',
-         '--report-time','200','--time-max','100','--no-paper-check')
+    call('exp/Section5_Inverse/export_three_sources.py','--data-root',inverse,'--out',out/'inverse','--no-paper-check')
     env=dict(ENV,LENS_FIGURE_OUT=str(fig))
     call('exp/Section4.1_Regions/make_regions_figure.py',env=env)
     call('exp/Section4.2_Peanut/plot_peanut_error.py','--data-root',data/'dirichlet','--out',fig/'fig_peanut_error.pdf')
@@ -67,8 +66,8 @@ def train(args):
         tasks += [('exp/Section4.4_Transport/run_fdm_comparison.py',['--case','S_D_f1','--n','32','64','128','256',
                                                                    '--upstream',upstream,'--out',out/'ot_fdm'])]
     if args.section in ('all','inverse'):
-        tasks += [('exp/Section5_Inverse/run_budget.py',['--seconds','200','--n','160','--out',out/'inverse']),
-                  ('exp/Section5_Inverse/audit_budget.py',['--data-root',out/'inverse'])]
+        tasks += [('exp/Section5_Inverse/run_three_sources.py',['--seconds','100','--n','160','--seeds','0,1,2,3,4','--out',out/'inverse']+(['--allow-battery'] if args.allow_battery else [])),
+                  ('exp/Section5_Inverse/audit_three_sources.py',['--data-root',out/'inverse'])]
     # Never append retraining output to an immutable packaged record directory.
     if any(out==p or p in out.parents for p in (ROOT/'exp',ROOT/'lens',ROOT/'refs')):
         raise SystemExit('Use a fresh output directory outside exp/, lens/ and refs/.')
@@ -86,6 +85,7 @@ def main():
     p.add_argument('--section',choices=('all','forward','inverse','ot-baseline'),default='all')
     p.add_argument('--upstream',type=Path)
     p.add_argument('--plan',action='store_true',help='Print commands without running fits')
+    p.add_argument('--allow-battery',action='store_true',help='Explicitly allow inverse fixed-time runs on battery and record telemetry')
     args=parser.parse_args()
     if args.command=='check':
         call('tools/verify.py');call('tests/run_all.py')

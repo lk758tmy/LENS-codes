@@ -13,12 +13,14 @@ def input_matrix(ell):
     return np.eye(2) if ell==0 else np.diag([v+.3,v-.3]) if ell==1 else np.array([[v,.3],[.3,v]])
 
 class InverseProblem:
-    def __init__(self,q,loads,M,K,lam=.4,rho=0.,mu=0.,fixed_source=None,tmax=None,grid=61,exact_weight=1.):
+    def __init__(self,q,loads,M,K,lam=.4,rho=0.,mu=0.,fixed_source=None,tmax=None,grid=61,exact_weight=1.,sensor_angles=None):
         self.loads=tuple(loads);self.nload=len(loads);self.M,self.K=M,K
         self.lam,self.rho,self.mu=float(lam),float(rho),float(mu)
         self.exact_weight=float(exact_weight)
         self.curvature_floor=.102
-        gd,qs,_=observation_angles();angles=np.r_[gd,qs];xx,yy=boundary(angles)
+        gd,qs,_=observation_angles()
+        if sensor_angles is not None:qs=np.asarray(sensor_angles,dtype=float)
+        angles=np.r_[gd,qs];xx,yy=boundary(angles)
         self.N=len(angles);self.nsensor=len(qs);self.m=self.N*self.nload
         self.x=torch.tensor(xx);self.y=torch.tensor(yy);self.angles=angles
         self.nx=torch.tensor(np.cos(angles));self.ny=torch.tensor(np.sin(angles))

@@ -50,7 +50,7 @@
     },
     "lens/inverse_fit.py": {
       "original": "lens/inverse_fit.py",
-      "sha256": "27034331bd7b7898c760f2cf65d49ccfa079b65c6871ec1a29fc8eea576e7320"
+      "sha256": "a30472e30ef22847705cfee3a8b35cc94c385eed5e036048b98017c6136478ec"
     },
     "lens/lm.py": {
       "original": "lens/lm.py",
@@ -190,19 +190,7 @@
     },
     "exp/Section5_Inverse/run_budget.py": {
       "original": "exp/Section5_Inverse/run_budget.py",
-      "sha256": "208e537f43a977942232fa42f9bd27ae0ac69676d04858eda1492a3a70508261"
-    },
-    "exp/Section5_Inverse/reference.py": {
-      "original": "exp/Section5_Inverse/reference.py",
-      "sha256": "0eb9c0702ff6b45e6a6a057cb0548389b06fc14acd9953f2ce351d59c8582c99"
-    },
-    "exp/Section5_Inverse/audit_budget.py": {
-      "original": "exp/Section5_Inverse/audit_budget.py",
-      "sha256": "4a570b737fedf896b4d5aa31d9b96a3c10998e14280ea72613791104edae594a"
-    },
-    "exp/Section5_Inverse/export_budget.py": {
-      "original": "exp/Section5_Inverse/export_budget.py",
-      "sha256": "f0f5461fb079bffb6d4be79ec968f5ded69fa31f8a4bbf12cf45f431bc1690e8"
+      "sha256": "27bc406467d22506a0b624c0e7845c6706643a55bcbfd9ecfa7e019b26eedf80"
     },
     "tests/test_repairs.py": {
       "original": "tests/test_repairs.py",
@@ -860,261 +848,421 @@
       "original": "exp/Section4.4_Transport/out/fdm_S_D_f1_2026-11-11/lens_boundary.npz",
       "sha256": "d19927b31cc77823642c6353702a66c1b6403ecebe9e117cd7313e504b160b79"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s0.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s0.json",
-      "sha256": "f7a6bad7323dc9b63269c88bff6bdeb497d78a964041d283140337244491c90b"
+    "exp/Section5_Inverse/source_cases.py": {
+      "original": "exp/Section5_Inverse/source_cases.py",
+      "sha256": "b9001f7699b2f853c3369dace670de1feebb7ffaeb5066a30226e649b973753f"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s0.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s0.npz",
-      "sha256": "f47f80e04fa8a37d667d3bc5718405e18a6a894a6100d8ae2999838c9f9ec00d"
+    "exp/Section5_Inverse/run_three_sources.py": {
+      "original": "exp/Section5_Inverse/run_three_sources.py",
+      "sha256": "4bdde910651f33091b502e60e36165f8c4ff966bdbad46df04956439828061d6"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s1.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s1.json",
-      "sha256": "2c6df7cdc7a128cceaa131f10edc02cb531a93ef86522028f16b1ddc59adb436"
+    "exp/Section5_Inverse/reference_three_sources.py": {
+      "original": "exp/Section5_Inverse/reference_three_sources.py",
+      "sha256": "e908b1ff635f71c4a871eac706c5ea3c65d2e87a3611e3ab61bee9eef1b7852d"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s1.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s1.npz",
-      "sha256": "3a09f20c4cbe5b41dcb406a059f0ebafb5a1f4914b7104169b8a05ef359c261e"
+    "exp/Section5_Inverse/audit_three_sources.py": {
+      "original": "exp/Section5_Inverse/audit_three_sources.py",
+      "sha256": "b8348e03093a3f2666a369cdae5724618b858c04e6e45c57e3400cca71bd1827"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s2.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s2.json",
-      "sha256": "39b88f48f49e2e738a7a02152e749395d2acd9d92a746e0b995a9ceb33409cba"
+    "exp/Section5_Inverse/export_three_sources.py": {
+      "original": "exp/Section5_Inverse/export_three_sources.py",
+      "sha256": "cb8944aedafa3f62a4e4b9175018e620bf6a30500d8ff03049a8b4937eca2ade"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s2.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s2.npz",
-      "sha256": "cf8e2ce23aa90705fdcad095ff867460b3a5c86e6e67035cae18076050597134"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/audit_integrity.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/audit_integrity.json",
+      "sha256": "284ca2f128ad5eed44872fa5730608df4d9fec0f6302532f222afa25f30b2104"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s3.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s3.json",
-      "sha256": "2e09646e565e04238ce39e9d0f77acd1c28651bd7d33d95db8dc7dd27b98b855"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s0.json",
+      "sha256": "00238a848ae4be4b57cfd01a8b4e7f333e674652ae4f7f1a97a5b99763ff6cbd"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s3.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s3.npz",
-      "sha256": "66c47efff309fc545f82b71b5c38d143f9174164b90673827a08e11ef627fec4"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s0.npz",
+      "sha256": "65326c99f62dd6864a9b18a52f429e50054c94d93c704bfe15b978f866eff780"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s4.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s4.json",
-      "sha256": "37b24f3891b77064a9982f80dfcf04ab0fdc7b294326cb9ab330190ecd6de2c2"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s1.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s1.json",
+      "sha256": "eda16ce7fe70081b7756d429640a6302049d2ca46d70e0ea660184f5dc988c22"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s4.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0.01_s4.npz",
-      "sha256": "cea95551a0255d0a295c4a92ceac9637e1833a89fb8401754ae30956ef58f74d"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s1.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s1.npz",
+      "sha256": "40d9e29e1a03a59743697e904cc95ffbc7bc7149401f44dec265ee10dab6993f"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0_s0.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0_s0.json",
-      "sha256": "12685c12f1ebff8dccd799e55b80a605915f57525470ba6641ccc74e54d70631"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s2.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s2.json",
+      "sha256": "b3c196f8a9d0e6a2b89457327079483dbcf22f5d9b4a85ea5db5fc44931880fa"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0_s0.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_A_e0_s0.npz",
-      "sha256": "1eb5cb9bce2c9f6c6863ce92e4dd1b71bf23309b9e200411abb0219f2654e420"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s2.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s2.npz",
+      "sha256": "d899663e42f6c90ad53adacab6b84b37a6c9543a0a48d73c958a89be6086bc27"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s0.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s0.json",
-      "sha256": "a02831766378ec3746859fef4497c473c24822df2bad8b096e4f378c566cb077"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s3.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s3.json",
+      "sha256": "01c7bd7207acf5066eee83ac35d33fd26a159e66868953e133cd225be91e8eb1"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s0.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s0.npz",
-      "sha256": "648fa8c1ca17146a6e28c1676ca6507e538cc24cfa7f02daa0aa2b3a1c2fb806"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s3.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s3.npz",
+      "sha256": "06210a672b7c0075b6ad3666e0be9dccb645cefcf51575fa9a6ed8f83b4df4c7"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s1.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s1.json",
-      "sha256": "3f35e19c1e74239b8086eb911e2a5f181ae5611dd73b954ade20729d14cb96c9"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s4.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s4.json",
+      "sha256": "eca1cc065cf33d5c4e0a594fd60ea849d5bce48ad83bb0f9904b2d076f44d9db"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s1.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s1.npz",
-      "sha256": "25ddd1799a375dfe58c3f17f4debff7457c58c23c62e836bd13731987dce56b5"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s4.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0.01_s4.npz",
+      "sha256": "7ce546aa11287c41104f23c390cdd59d3026a40008229b0b22a1ecb1386d38c5"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s2.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s2.json",
-      "sha256": "a8da5c860675ac18f205ab1ab8628ae902ca6497d2b9eff9ebbe1c57e02feff7"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0_s0.json",
+      "sha256": "4a9b3ab1e56e09e8a3c71817329b826841f5f5b85e00d9a2397c7f7d7de7d1c5"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s2.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s2.npz",
-      "sha256": "c9821ad473296a36718e5da27dcfbc09d2ed6f239f33a4bfb094f2238cebafa9"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_A_e0_s0.npz",
+      "sha256": "88077d442d9c0fd4e6ae483c22c43794b44b562d3010680d32edbad172dc9ef9"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s3.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s3.json",
-      "sha256": "f12ed35b07e65e5789a26d6b5594365bc73c739f457c7456a7a7390b99fdb14d"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s0.json",
+      "sha256": "3eaa0a5140cc7d2c1d4e09d675902db5e396b5571f3e7cfcf3cf9feef6c24333"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s3.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s3.npz",
-      "sha256": "41e08e31591cfa1faa4eb8cbc0c675b088beabc0fe400c19de59af22b5b971fb"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s0.npz",
+      "sha256": "cb69c7a5af8d893692bbd414c95d162eebf8ab3689803e598d9c3e6dd894ef59"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s4.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s4.json",
-      "sha256": "b3278b7ffee75060648e88c21a326c64c404e34cc17767e86b4c6be1bc1cfda7"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s1.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s1.json",
+      "sha256": "0e29ea42a284348acee82258b1bee662e7c8c2a4db8ae4e48743df73b1b84366"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s4.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0.01_s4.npz",
-      "sha256": "fb194f4a6dfaf7eece05adf6e0923e517dcbbe437a0596142ec49d97e8a74e65"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s1.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s1.npz",
+      "sha256": "82bc0687201497d290e189beb666d097ecccabc309661e973b81b328b476a920"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0_s0.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0_s0.json",
-      "sha256": "71ad993a3f95a650fd373adf3cee509e7f80ecc4b4111db1bb54510cffc4c015"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s2.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s2.json",
+      "sha256": "453230de75b5337489aae6c82abf0db7c45459b62c57d3be06d32d5db9fb610c"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0_s0.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/FDM_B_e0_s0.npz",
-      "sha256": "cce6cdf903e09de598629eff9930f91ee41e7e9d630795ae4c1da2bb67fe4eef"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s2.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s2.npz",
+      "sha256": "c62e26030356015e106cc476d4a02870e4f7054b4c42d4906a7d12ac1b6128a8"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/fdm_iteration_curves.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/fdm_iteration_curves.json",
-      "sha256": "323da5fd4512753739c72c6a76d2f99187ea03eeae4ee66ec004298e454d2999"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s3.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s3.json",
+      "sha256": "32e8b6dc036001ace63359457853f11329841fab3e6243f920f43ba47ec0954d"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/final_audit.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/final_audit.json",
-      "sha256": "d070d7bc210a886dd4c1849783a4f149714ddb146fc270114a8272627942c213"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s3.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s3.npz",
+      "sha256": "9776bfdc68c3d08b948e4e6d4feba845f4118f4cb6aba82a8e9fb55f0d5ece81"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s0.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s0.json",
-      "sha256": "4ec101d17ccb55133139616038523411ab0247540763404621439d623b444b4c"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s4.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s4.json",
+      "sha256": "519d614da6a05f58c3bc0d6d2c9e8862b7325ac00325301fa830366931d00e76"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s0.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s0.npz",
-      "sha256": "7b5e769a2f599ca7cae3908b8bad0f2fb85fd58cd3582b8e67b72514a600d2ae"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s4.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0.01_s4.npz",
+      "sha256": "fea64123ba8a5785a44a310cf1a79f11a0d391864cc7dfb9a1b447e565afc395"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s1.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s1.json",
-      "sha256": "03f16384ef1957f9092f89f9452afedbeb4c39449979b9138b285162601ec4ca"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0_s0.json",
+      "sha256": "c956ee94294821e7695cb462d198215b4784d95a8a1f02f43eefad5bf650bd2f"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s1.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s1.npz",
-      "sha256": "e6c804315610c384e6ee76b157713645916ef6957c60c3c6f5af0da1d95cefd3"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_B_e0_s0.npz",
+      "sha256": "e534481df72b99a13d9c6dcd2ffb37838a9604ce555193db424c7c459f5e250f"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s2.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s2.json",
-      "sha256": "65669c036bf70910ec9c946fda176d7eea5dbd876e08271cce4ed2b14a80cbcf"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s0.json",
+      "sha256": "d341b3962be19c62b5ba4ec3457a951f87380ad627b30a30b3d522d0fbcad9aa"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s2.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s2.npz",
-      "sha256": "472b49e1e992c96d0a7e0b83afd9b92092b5ea8786fe7965dc0f71c37b5ad6f8"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s0.npz",
+      "sha256": "6ba19c9121503d6e660758417f0cf5b12f156f922c0a248cc09fc3cb951bb3f0"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s3.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s3.json",
-      "sha256": "ce618c913a7820a5f5edd8ebb3ea71716d28e36bc689e29506045a77734d6159"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s1.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s1.json",
+      "sha256": "cfe78a4fb3d6c7da2fb1f9e1bb8f6d3c03288f90af39f0a965a2738f997b1e25"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s3.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s3.npz",
-      "sha256": "ca405928d57fb746476d6d2fc1082c55a31275e91d550b50c9fd1339f7b5dc01"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s1.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s1.npz",
+      "sha256": "005b4ad632763667aeaa00e2afb9866720fcfc4683488c66b15cccf192968282"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s4.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s4.json",
-      "sha256": "ae7e49f96736bbc4f3c6513bb0027b361d74f2499b510bcf64b6bb1ab6464888"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s2.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s2.json",
+      "sha256": "c8caea89ed7a6ec6510657ac60739318f250fa1f759ce5088f207865ef7fa1a2"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s4.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0.01_s4.npz",
-      "sha256": "a14c780a378051c3ed1ab61345d4aab0be7ad5d00bedaad07b5404a58bec55d8"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s2.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s2.npz",
+      "sha256": "98e437f91014abb023162f7d6450a841c17a3c7d1ce24d4b2789d0dc741da65f"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0_s0.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0_s0.json",
-      "sha256": "cf811b5bbceccae7deb4cfc8a178a0703be26be4a7bbf7e77327d48f19c19be5"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s3.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s3.json",
+      "sha256": "f40b426c23ee6425b67cf3335f26d0103e96b5255f2ad46467c7899826bcc842"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0_s0.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_A_e0_s0.npz",
-      "sha256": "ef981f42d037316bd30b51a65347c5bcf2397c6bb87129af304d5aa42b922348"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s3.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s3.npz",
+      "sha256": "f16e96770176fbb7ca45f2f35d6bb3aa1abee2f4cd590588709ccb045f34a4dd"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s0.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s0.json",
-      "sha256": "6de38ee18fe8ab81d602b6e3aeeee9485aa6e7449f49e77e1bab434a00ee2f21"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s4.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s4.json",
+      "sha256": "ca83f84285af544b088d38001f49e91d649b99a3a4d46c062de3de84d38820ae"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s0.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s0.npz",
-      "sha256": "3f474179154deeb01b62192dbb6e431ee97ff2720ba6416b71b37db52dfcafb6"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s4.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0.01_s4.npz",
+      "sha256": "8baad7d19b6adc1893e285661aa1180107ffabed3b66f39033f573dd5c798b6b"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s1.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s1.json",
-      "sha256": "2ae960c397ec20f612daf22b9a02b1c4791bf26ccc8963bdbe5c8ba8f42285ef"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0_s0.json",
+      "sha256": "300d5a2ae87d930663ca4e91928c4613ab166bb27677d27bd2a5328bd1f14542"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s1.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s1.npz",
-      "sha256": "abf8bffc0ab3b42435a0a8d3369db266bf7462ef0917d17bc9abb3c14cd6ef89"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/FDM_C_e0_s0.npz",
+      "sha256": "6138efd3db36ea59a3c8011357f67b87c521035b3baccbd054926fe5e894806e"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s2.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s2.json",
-      "sha256": "053418b94f42c9efb08958fe0ab2d68c3817ea662193cda7e0a79a61d7bb0fe0"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/fdm_iteration_curves.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/fdm_iteration_curves.json",
+      "sha256": "e990bc40717b436259a96a5e079f04a46761a06225f8f2c79f528a35e16639bf"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s2.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s2.npz",
-      "sha256": "975f068e3af92a5dd7542b8f27a583819ddc217faabd6b597e9f9083f8688d14"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/final_audit.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/final_audit.json",
+      "sha256": "1e3b3d001e022a133c4cbdd2831c248ecf884dc9c875f77f2ddb486fb4ef4cab"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s3.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s3.json",
-      "sha256": "103dd62ad6749e119d3c6ece3a50ca8bd59b289db925c62de7e1d30d2a0a158d"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s0.json",
+      "sha256": "6e1c38d15045e7ef21871c6e54c761e92d0137a50774c6613d1970b1d02fc76e"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s3.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s3.npz",
-      "sha256": "948f2726ab294c464a9a235e25f77fae299eb7c8d782e8f48114c394b18247c8"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s0.npz",
+      "sha256": "cea415643a96cf5269e92fa732b2c18d00bbec3b378db618e03da0aac9af8d09"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s4.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s4.json",
-      "sha256": "7aca6f1cfd4cc7026a19a7ec360ae42317cc0f96bfa25843a4bfcc37ca587a85"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s1.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s1.json",
+      "sha256": "45afcdf7919fb0989035b4eb8d09c31525dc9dfe37d7341cff822483a37e799c"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s4.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0.01_s4.npz",
-      "sha256": "23db267b29991ffde842c0a45088431e4fe89307c3a97077465ba7789c51d5ab"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s1.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s1.npz",
+      "sha256": "ec7df4519d5e834ce397eb6968b97f130ef1f14935227b2d8463f09c4ba8b977"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0_s0.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0_s0.json",
-      "sha256": "af8a43e5221c4667435c0411dd8522b5a3ba8217d4119f4d4c61e778718bed23"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s2.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s2.json",
+      "sha256": "bb1514c5302547bca08caff9f41b9361193b29fd7d66c30b561b0a64c4c39d97"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0_s0.npz": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/LENS_B_e0_s0.npz",
-      "sha256": "9b05ffcea8b654c2b800f3a22c03c693f08b7c7b04335f0939af3d18848e5f12"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s2.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s2.npz",
+      "sha256": "a7478da20ff2680d4773d09585af3ad17c1244f64ed2447fac027643d89d65ec"
     },
-    "exp/Section5_Inverse/out/budget200_2026-11-19/protocol.json": {
-      "original": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27/protocol.json",
-      "sha256": "7272852987ee0339389cb68c18b2b3570c9950e2048f6b584a3fb4c9c49bd478"
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s3.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s3.json",
+      "sha256": "c1f6c609750da3848a64a76653f51715b29afe33927bd98adc7f94e1127e3dac"
     },
-    "exp/Section5_Inverse/out/reference_v1/A_g0_n640.json": {
-      "original": "exp/Section5_Inverse/out/reference_v1/A_g0_n640.json",
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s3.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s3.npz",
+      "sha256": "04ee0044b1e75eca53dc6906c37c7a8880ea356707c8de0b7bbe22e45cd3a166"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s4.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s4.json",
+      "sha256": "51bd2d0c2e2fd10c46c7d0f4849d9a8807bfd5c110e3835aaa7079f4a10a2e34"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s4.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0.01_s4.npz",
+      "sha256": "23e7b24405a04337023d4bd3329b7ba944d0a374d55a3ad34bd60ae542ba4998"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0_s0.json",
+      "sha256": "f54a6828262baef2091a758c03235c25cdef7c1d46b75b8f44e5a00c8292be6f"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_A_e0_s0.npz",
+      "sha256": "8dc8b84a88e8f70bd7179e77dde46ebfa9c02a27dcea889ef6e144e35a4424d1"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s0.json",
+      "sha256": "9e8189ae679405a9adc5afe079a70c57ded2d3c6d3932a603c2e5a30706c75dc"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s0.npz",
+      "sha256": "f46065fb0e656fc97eb2bae5cd4e90033b875296e5698dfc56b732f843a4078d"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s1.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s1.json",
+      "sha256": "2e89bfc6385fcb04a3b03558772518563217a9d5fd1a90b49bedc581be504f2c"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s1.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s1.npz",
+      "sha256": "c9116298a919c9cd2d234c4ee586351a1fc15b993be0ae068ca824ad2d4c0f9e"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s2.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s2.json",
+      "sha256": "d1a4672a0805dc2e88b1c6c97a659163fb1d3a062e8fbf6713787984874a1416"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s2.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s2.npz",
+      "sha256": "6f6f80c64adcf32c05eacf7c8224e7024e6fcf5d501be8dc61a4cbe4f9f60323"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s3.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s3.json",
+      "sha256": "919ab77b618e8ff0c8946265ded401a31c6568a6db9d2e1962fb56676db46f09"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s3.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s3.npz",
+      "sha256": "d75e1e7ec1fbd75d8d93382359c87dec18e05f62fa7f03f59f1973edf290e8f8"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s4.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s4.json",
+      "sha256": "0d47d29b9c0d15254422a18f5bdd2cd13b3e3a4b5f2808a8249a482bc4298204"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s4.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0.01_s4.npz",
+      "sha256": "b5783db10abe813cd7489c4f245fb61ca5d330c31592c00ccba79656c2ec93a0"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0_s0.json",
+      "sha256": "da6473b25010ddf053db66aeebf0009e16dfceae835aad50c03563b62b548e60"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_B_e0_s0.npz",
+      "sha256": "a3bb590b1611052c0201b85ca26958937c677f787df1aa4d630cd5d3ed5ad885"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s0.json",
+      "sha256": "a3b03e362ac13c30d9434806978444450be1a7741b768ffec0ba7a70c662886b"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s0.npz",
+      "sha256": "ac29a45abb362ef1431174cadb3fe31dcd1d8473ca0f5148a01b6aa1d3248d5c"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s1.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s1.json",
+      "sha256": "ea17881e5c19bc9d8461f95ec8379ccfcde95b210af0639027694a308200700d"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s1.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s1.npz",
+      "sha256": "51b8764f385d3239ee7eca2b99b0dda75838ef4658c1ae165247fed38ceb543b"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s2.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s2.json",
+      "sha256": "c6ebb303ed31bd4a777695b13db47f6d946fa99bfb15792955d19305ff39d477"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s2.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s2.npz",
+      "sha256": "a680a305b9c9ead8fbef81dfa26020156c17a6ea93171636f85026adc55caa2f"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s3.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s3.json",
+      "sha256": "fbf3872c85d953bb342ba6bbd767143945bb8dc07a1580fcd06ff921d12e2c16"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s3.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s3.npz",
+      "sha256": "925a4db0529698e393708e87069fc1bdbd7a8119a7c9ca16aed2a87a1fe2fcc6"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s4.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s4.json",
+      "sha256": "371460f08508d022d63f6445567285da658cc765b5b65f0ec90ac9c3c78bbb99"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s4.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0.01_s4.npz",
+      "sha256": "4917b39777cbe158ed1418fcb5d244b1aae482eca8b41a9bc54e3ac8d6d6ff53"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0_s0.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0_s0.json",
+      "sha256": "9226172beb66952dd8a4686ad534f41f142fc45b2e7f4b380009c699660c93ca"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0_s0.npz": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/LENS_C_e0_s0.npz",
+      "sha256": "1c49b2166e9b39d80f2179eb57db0e4195cba4ce479d033301c2999e4713dd46"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol.json",
+      "sha256": "f25f630cf1fb601c5303c8138e7c159b4a2e35e78cfc1db7136d3d2480fc0451"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol_AB_previous.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol_AB_previous.json",
+      "sha256": "a0167515cce1fff9efe5ad7fb456734e14d44213081543a96b9ce21336ce58d7"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol_AC_2026-12-02.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol_AC_2026-12-02.json",
+      "sha256": "b5ba776398d9ca1aef3ec8b7f9b608f5656f89fd52210239c444a4f70290089a"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol_B07_2026-12-03.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol_B07_2026-12-03.json",
+      "sha256": "139efc4bb709ebaad41fd384a22e7eae797fd8fc1b60eceefbb293a79beafb56"
+    },
+    "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol_Cexp_2026-12-03.json": {
+      "original": "exp/Section5_Inverse/out/budget100_ABC_expC_2026-12-03/protocol_Cexp_2026-12-03.json",
+      "sha256": "9e40837299308192ca8d6f5e828c999064d7c714f5baa57d910ef106e7cd17d0"
+    },
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g0_n640.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g0_n640.json",
       "sha256": "25fd1f3f60f88da44941134080469d8e02bce93f970cc6032e4a1f4bb98543dc"
     },
-    "exp/Section5_Inverse/out/reference_v1/A_g0_n640.npz": {
-      "original": "exp/Section5_Inverse/out/reference_v1/A_g0_n640.npz",
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g0_n640.npz": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g0_n640.npz",
       "sha256": "94a4e6f8a538b7c8cf543f889d56a39db3db0c197cf6351f94c4a6a07d7ef958"
     },
-    "exp/Section5_Inverse/out/reference_v1/A_g1_n640.json": {
-      "original": "exp/Section5_Inverse/out/reference_v1/A_g1_n640.json",
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g1_n640.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g1_n640.json",
       "sha256": "2cefb442ab4e04c0dcc9dc8ceb67a9d522a2e34d9db439fb2d8f1af7c2a87467"
     },
-    "exp/Section5_Inverse/out/reference_v1/A_g1_n640.npz": {
-      "original": "exp/Section5_Inverse/out/reference_v1/A_g1_n640.npz",
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g1_n640.npz": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g1_n640.npz",
       "sha256": "d3a62c9e5930c30150e11c854338a7da4d19486731bcdded44572ae52a7b886c"
     },
-    "exp/Section5_Inverse/out/reference_v1/A_g2_n640.json": {
-      "original": "exp/Section5_Inverse/out/reference_v1/A_g2_n640.json",
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g2_n640.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g2_n640.json",
       "sha256": "01a359be1d9da2a8714ab08d921204b878b874418e00120c7109b9beb2b78f63"
     },
-    "exp/Section5_Inverse/out/reference_v1/A_g2_n640.npz": {
-      "original": "exp/Section5_Inverse/out/reference_v1/A_g2_n640.npz",
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g2_n640.npz": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/A_g2_n640.npz",
       "sha256": "5ef5f58df486efffe07f0113311345ff89672c62b45870041d21ff0914d02dfa"
     },
-    "exp/Section5_Inverse/out/reference_v1/C_g0_n640.json": {
-      "original": "exp/Section5_Inverse/out/reference_v1/C_g0_n640.json",
-      "sha256": "07ab2c03df0fab8b5bb104cb79a31cc7114b421acd16d74f5893d20723e0e1f7"
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g0_n640.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g0_n640.json",
+      "sha256": "4b7642d69b117e5f9ea2036097f76196feb5d794e3ff68c34439107c1df1d0e1"
     },
-    "exp/Section5_Inverse/out/reference_v1/C_g0_n640.npz": {
-      "original": "exp/Section5_Inverse/out/reference_v1/C_g0_n640.npz",
-      "sha256": "d19d4efffd210859b12633493313bc226af98de9b5b663ab0d2233acc1943e4f"
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g0_n640.npz": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g0_n640.npz",
+      "sha256": "417a4774c88a88628fee383cddcb76214eabb53911c3d02684dd0a7c90de8e6f"
     },
-    "exp/Section5_Inverse/out/reference_v1/C_g1_n640.json": {
-      "original": "exp/Section5_Inverse/out/reference_v1/C_g1_n640.json",
-      "sha256": "a7ebf85c4679bb8bd0a5962eca896c686ae04072c1cacbdfdef3850583420365"
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g1_n640.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g1_n640.json",
+      "sha256": "f0fd87a724313c0beccfd35f7cde78e8feec3956258bb4399fe96b8f862ac05b"
     },
-    "exp/Section5_Inverse/out/reference_v1/C_g1_n640.npz": {
-      "original": "exp/Section5_Inverse/out/reference_v1/C_g1_n640.npz",
-      "sha256": "c62cd50d1197cad70b521cbcf2a44946aae762e14a92381280fe0534d41b9c7b"
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g1_n640.npz": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g1_n640.npz",
+      "sha256": "9a9edfa22e5a83bf8991a0594ee86e39ce182bf197b34b301e1f99f7c16125fe"
     },
-    "exp/Section5_Inverse/out/reference_v1/C_g2_n640.json": {
-      "original": "exp/Section5_Inverse/out/reference_v1/C_g2_n640.json",
-      "sha256": "4ded4919c468f480afca1c5c12ca76a3b8fb3d3a655afb6baa7e2fb6a80e6db7"
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g2_n640.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g2_n640.json",
+      "sha256": "fb535f14da7ecb5b46c61827bad92f1b35e5521e6d73ba5280808c6225acc30f"
     },
-    "exp/Section5_Inverse/out/reference_v1/C_g2_n640.npz": {
-      "original": "exp/Section5_Inverse/out/reference_v1/C_g2_n640.npz",
-      "sha256": "c2673250bc327fb4c421056e881defaff93e3e6a66a50d48000d8af19703915e"
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g2_n640.npz": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/B_g2_n640.npz",
+      "sha256": "112ad158fc35f9b638d025b643a57fb5fde61f4ff25b5c6b010e6a82e850ffc5"
     },
-    "exp/Section5_Inverse/out/reference_v1/source_hashes.json": {
-      "original": "exp/Section5_Inverse/out/reference_v1/source_hashes.json",
-      "sha256": "5c2ce3270925e68f79a8255943493c241933e91f77b7a1bc7d8f7c89e8c9f037"
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g0_n640.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g0_n640.json",
+      "sha256": "af1e4088d93a346363e78a0efe5503dd4cd1d4302d098b5aa481f491bd1a10cb"
+    },
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g0_n640.npz": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g0_n640.npz",
+      "sha256": "6d9f3aeaaca93f5df3609d1e61ae65a4c81a86c20093d5c676af521372dba394"
+    },
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g1_n640.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g1_n640.json",
+      "sha256": "f2d0da04ce3ea08c5a0bdebb404b91af94e5fe5ddf09f7e07a830b0682e3810c"
+    },
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g1_n640.npz": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g1_n640.npz",
+      "sha256": "f346eec2422d46bf001b5f9c47f4a7412b099551fc042f36952d7fdf11893249"
+    },
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g2_n640.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g2_n640.json",
+      "sha256": "817753b72fcfeef9c720ade71aaaf7f3d2ebd333b3085b6e31bac90a18e9b83a"
+    },
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g2_n640.npz": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/C_g2_n640.npz",
+      "sha256": "96c95aea74169863af4e9e99bc730c818494f38a423a72238e10ee21f2726b1b"
+    },
+    "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/reference_provenance.json": {
+      "original": "exp/Section5_Inverse/out/reference_ABC_expC_2026-12-03/reference_provenance.json",
+      "sha256": "e5e422b2240767c36e89b693a33ed2130b811b32ce436bb7d752dbd8005da0fe"
     }
   },
   "selected_jsonl": [
@@ -1407,89 +1555,133 @@
     {
       "path": "exp/run_release.py",
       "reason": "Keep unchanged power_state helper; omit obsolete legacy batch driver."
-    },
-    {
-      "path": "exp/Section5_Inverse/run_budget.py",
-      "reason": "Adopt fixed rho=1e-9 for all 1% noise cases; noiseless rho=0; original uniform sensors."
-    },
-    {
-      "path": "exp/Section5_Inverse/export_budget.py",
-      "reason": "Report 200s table/profile and first-100s curves; update fixed-rho description."
-    },
-    {
-      "path": "reproduce.py",
-      "reason": "Use --report-time 200 for inverse table."
     }
   ],
   "excluded": "Historical releases, superseded ellipses, tuning/diagnostics, rho experiments, manuscript and caches. Full adverse cases in the published sweeps are retained.",
-  "inverse_update": {
-    "date": "2026-11-27",
-    "rho_noisy": 1e-09,
-    "rho_noiseless": 0,
-    "sampling": "original uniform arclength, 64 normal sensors per load",
-    "budget_seconds": 200,
-    "table_seconds": 200,
-    "profile_seconds": 200,
-    "curve_display_seconds": 100,
-    "new_noisy_runs": 19,
-    "reused_noisy_runs": 1,
-    "reused_noiseless_runs": 4,
-    "reused_case_notes": {
-      "FDM_A_e0_s0.json": {
-        "origin": "E:\\Codes\\MongeA LENS\\exp\\Section5_Inverse\\out\\budget200_2026-11-19\\FDM_A_e0_s0.json",
-        "sha256": "12685c12f1ebff8dccd799e55b80a605915f57525470ba6641ccc74e54d70631",
-        "reason": "rho=0 noiseless case unchanged"
-      },
-      "FDM_A_e0_s0.npz": {
-        "origin": "E:\\Codes\\MongeA LENS\\exp\\Section5_Inverse\\out\\budget200_2026-11-19\\FDM_A_e0_s0.npz",
-        "sha256": "1eb5cb9bce2c9f6c6863ce92e4dd1b71bf23309b9e200411abb0219f2654e420",
-        "reason": "rho=0 noiseless case unchanged"
-      },
-      "FDM_B_e0_s0.json": {
-        "origin": "E:\\Codes\\MongeA LENS\\exp\\Section5_Inverse\\out\\budget200_2026-11-19\\FDM_B_e0_s0.json",
-        "sha256": "71ad993a3f95a650fd373adf3cee509e7f80ecc4b4111db1bb54510cffc4c015",
-        "reason": "rho=0 noiseless case unchanged"
-      },
-      "FDM_B_e0_s0.npz": {
-        "origin": "E:\\Codes\\MongeA LENS\\exp\\Section5_Inverse\\out\\budget200_2026-11-19\\FDM_B_e0_s0.npz",
-        "sha256": "cce6cdf903e09de598629eff9930f91ee41e7e9d630795ae4c1da2bb67fe4eef",
-        "reason": "rho=0 noiseless case unchanged"
-      },
-      "LENS_A_e0_s0.json": {
-        "origin": "E:\\Codes\\MongeA LENS\\exp\\Section5_Inverse\\out\\budget200_2026-11-19\\LENS_A_e0_s0.json",
-        "sha256": "cf811b5bbceccae7deb4cfc8a178a0703be26be4a7bbf7e77327d48f19c19be5",
-        "reason": "rho=0 noiseless case unchanged"
-      },
-      "LENS_A_e0_s0.npz": {
-        "origin": "E:\\Codes\\MongeA LENS\\exp\\Section5_Inverse\\out\\budget200_2026-11-19\\LENS_A_e0_s0.npz",
-        "sha256": "ef981f42d037316bd30b51a65347c5bcf2397c6bb87129af304d5aa42b922348",
-        "reason": "rho=0 noiseless case unchanged"
-      },
-      "LENS_B_e0_s0.json": {
-        "origin": "E:\\Codes\\MongeA LENS\\exp\\Section5_Inverse\\out\\budget200_2026-11-19\\LENS_B_e0_s0.json",
-        "sha256": "af8a43e5221c4667435c0411dd8522b5a3ba8217d4119f4d4c61e778718bed23",
-        "reason": "rho=0 noiseless case unchanged"
-      },
-      "LENS_B_e0_s0.npz": {
-        "origin": "E:\\Codes\\MongeA LENS\\exp\\Section5_Inverse\\out\\budget200_2026-11-19\\LENS_B_e0_s0.npz",
-        "sha256": "9b05ffcea8b654c2b800f3a22c03c693f08b7c7b04335f0939af3d18848e5f12",
-        "reason": "rho=0 noiseless case unchanged"
-      },
-      "LENS_B_e0.01_s0.json": {
-        "json": "E:\\GPT projects\\MA\\inverse_followup_2026-11-27\\fresh_checks\\B_uniform_fresh_rho1e-09_s0.json",
-        "json_sha256": "5cea709eadc681f565b18c2e6d7c77c1bf1aea39df592346db2f5f8dc5f2d9a8",
-        "npz_sha256": "0bd2014e48d4d17072ccbbde0fb02db5dfcee01ddd18305753e04414c19f74fc",
-        "reason": "Existing complete from-scratch fixed-rho=1e-9 200s run; no continuation"
-      },
-      "LENS_B_e0.01_s0.npz": {
-        "json": "E:\\GPT projects\\MA\\inverse_followup_2026-11-27\\fresh_checks\\B_uniform_fresh_rho1e-09_s0.json",
-        "json_sha256": "5cea709eadc681f565b18c2e6d7c77c1bf1aea39df592346db2f5f8dc5f2d9a8",
-        "npz_sha256": "0bd2014e48d4d17072ccbbde0fb02db5dfcee01ddd18305753e04414c19f74fc",
-        "reason": "Existing complete from-scratch fixed-rho=1e-9 200s run; no continuation"
-      }
+  "section5_revision_2026_12_02": {
+    "source_formulas": {
+      "A": "1+0.3*sin(2*pi*x)+0.15*cos(6*pi*x)",
+      "B": "0.82+0.6*exp(-0.5*((x-0.5)/0.12)^2)",
+      "C": "1+0.3*tanh((x-0.5)/0.12)"
     },
-    "original_data_directory": "exp/Section5_Inverse/out/budget200_rho1e9_2026-11-27",
-    "public_directory_retained_for_compatibility": "exp/Section5_Inverse/out/budget200_2026-11-19/",
-    "public_numerical_core": "lens/ and refs/ byte-identical to 2026-11-20 public release; private optional sensor-angle branch excluded."
+    "budget_seconds": 100,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cases": 36,
+    "removed_superseded_package_paths": [
+      "exp/Section5_Inverse/audit_budget.py",
+      "exp/Section5_Inverse/export_budget.py",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s0.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s0.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s1.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s1.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s2.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s2.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s3.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s3.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s4.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0.01_s4.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0_s0.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_A_e0_s0.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s0.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s0.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s1.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s1.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s2.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s2.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s3.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s3.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s4.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0.01_s4.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0_s0.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/FDM_B_e0_s0.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s0.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s0.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s1.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s1.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s2.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s2.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s3.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s3.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s4.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0.01_s4.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0_s0.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_A_e0_s0.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s0.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s0.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s1.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s1.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s2.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s2.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s3.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s3.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s4.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0.01_s4.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0_s0.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/LENS_B_e0_s0.npz",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/fdm_iteration_curves.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/final_audit.json",
+      "exp/Section5_Inverse/out/budget200_2026-11-19/protocol.json",
+      "exp/Section5_Inverse/out/reference_v1/A_g0_n640.json",
+      "exp/Section5_Inverse/out/reference_v1/A_g0_n640.npz",
+      "exp/Section5_Inverse/out/reference_v1/A_g1_n640.json",
+      "exp/Section5_Inverse/out/reference_v1/A_g1_n640.npz",
+      "exp/Section5_Inverse/out/reference_v1/A_g2_n640.json",
+      "exp/Section5_Inverse/out/reference_v1/A_g2_n640.npz",
+      "exp/Section5_Inverse/out/reference_v1/C_g0_n640.json",
+      "exp/Section5_Inverse/out/reference_v1/C_g0_n640.npz",
+      "exp/Section5_Inverse/out/reference_v1/C_g1_n640.json",
+      "exp/Section5_Inverse/out/reference_v1/C_g1_n640.npz",
+      "exp/Section5_Inverse/out/reference_v1/C_g2_n640.json",
+      "exp/Section5_Inverse/out/reference_v1/C_g2_n640.npz",
+      "exp/Section5_Inverse/out/reference_v1/results.jsonl",
+      "exp/Section5_Inverse/out/reference_v1/source_hashes.json",
+      "exp/Section5_Inverse/reference.py"
+    ],
+    "fixed_budget_helpers": "dump/run_lens/run_fdm extracted verbatim from previous packaged file; obsolete two-source CLI removed",
+    "original_project_records": "All old project records remain untouched; removed package records are in the before-update backup/archive.",
+    "requirements": "Preserved current requirements.txt; restored previously missing requirements-ot.txt from the original archive.",
+    "reference_aliases": {
+      "A": "previous paper source B, legacy reference A",
+      "B": "new Gaussian offset 0.82, newly solved n640 fields",
+      "C": "smooth_layer reference reused byte-for-byte"
+    }
+  },
+  "gaussian_baseline_revision_2026_12_03": {
+    "formula": "0.7+0.6*exp(-0.5*((x-0.5)/0.12)^2)",
+    "fresh_cases": 12,
+    "budget_seconds": 100,
+    "noise_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "source_AC": "Retained unchanged from Dec 2",
+    "criterion": "LENS E2 smaller than FDM both without noise and in the five-seed noisy mean",
+    "configuration": "Only Gaussian baseline changed; solver settings fixed; all seeds retained",
+    "original_082": "Original private datasets and Dec 2 archives preserved"
+  },
+  "exponential_C_revision_2026_12_03": {
+    "formula": "exp(x-0.5)",
+    "fresh_cases": 12,
+    "budget_seconds": 100,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "source_AB": "Data retained byte-for-byte",
+    "numerical_settings": "Unchanged",
+    "previous_smooth_layer": "Preserved in private project datasets and earlier archives",
+    "layout_review": "Not performed, as requested"
   }
 }
